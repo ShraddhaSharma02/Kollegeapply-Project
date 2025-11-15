@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRM University - Leading Private University in India</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>SRM University</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#placements">Placements</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to SRM University</h1>
+            <p>Excellence in Education Since 1985</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openFeesModal()">Check Course-wise Fees</button>
+                <button class="btn btn-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                <button class="btn btn-accent" onclick="scrollToForm()">Apply Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title">University Overview</h2>
+            <div class="overview-content">
+                <div class="overview-text">
+                    <p>SRM University, established in 1985, is one of India's leading private universities with a strong commitment to excellence in education, research, and innovation. With multiple campuses across India, SRM offers a diverse range of programs across various disciplines.</p>
+                    <p>Our university is recognized by UGC and accredited by NAAC with an 'A++' grade. We have partnerships with over 150 international universities and offer global exposure to our students.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>50,000+</h3>
+                        <p>Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>3,500+</h3>
+                        <p>Faculty Members</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <p>International Partnerships</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>95%</h3>
+                        <p>Placement Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Computer Science Engineering</h3>
+                    <p>B.Tech, M.Tech, Ph.D programs with industry-aligned curriculum</p>
+                </div>
+                <div class="course-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Medical Sciences</h3>
+                    <p>MBBS, BDS, Pharmacy, Nursing programs</p>
+                </div>
+                <div class="course-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Business Administration</h3>
+                    <p>BBA, MBA programs with global exposure</p>
+                </div>
+                <div class="course-card">
+                    <i class="fas fa-gavel"></i>
+                    <h3>Law</h3>
+                    <p>BA LLB, BBA LLB, LLM programs</p>
+                </div>
+                <div class="course-card">
+                    <i class="fas fa-flask"></i>
+                    <h3>Biotechnology</h3>
+                    <p>B.Tech, M.Tech in Biotechnology</p>
+                </div>
+                <div class="course-card">
+                    <i class="fas fa-building"></i>
+                    <h3>Architecture</h3>
+                    <p>B.Arch, M.Arch programs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section id="fees" class="section">
+        <div class="container">
+            <h2 class="section-title">Fee Structure</h2>
+            <p class="section-subtitle">Transparent and affordable fee structure for all programs</p>
+            <button class="btn btn-primary" onclick="openFeesModal()">View Course-wise Fees</button>
+        </div>
+    </section>
+
+    <!-- Placements Section -->
+    <section id="placements" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Placements & Career</h2>
+            <div class="placements-content">
+                <div class="placement-stats">
+                    <div class="placement-stat">
+                        <h3>95%</h3>
+                        <p>Placement Rate</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>₹12 LPA</h3>
+                        <p>Average Package</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>₹45 LPA</h3>
+                        <p>Highest Package</p>
+                    </div>
+                    <div class="placement-stat">
+                        <h3>500+</h3>
+                        <p>Recruiting Companies</p>
+                    </div>
+                </div>
+                <div class="companies">
+                    <h3>Top Recruiters</h3>
+                    <div class="company-logos">
+                        <span>Microsoft</span>
+                        <span>Google</span>
+                        <span>Amazon</span>
+                        <span>TCS</span>
+                        <span>Infosys</span>
+                        <span>Wipro</span>
+                        <span>Accenture</span>
+                        <span>IBM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section">
+        <div class="container">
+            <h2 class="section-title">Campus Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Library</h3>
+                    <p>State-of-the-art library with 5 lakh+ books and digital resources</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-flask"></i>
+                    <h3>Laboratories</h3>
+                    <p>Well-equipped labs for all engineering and science programs</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Sports Complex</h3>
+                    <p>Olympic-size swimming pool, gym, and sports facilities</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-home"></i>
+                    <h3>Hostels</h3>
+                    <p>Separate hostels for boys and girls with modern amenities</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Cafeteria</h3>
+                    <p>Multi-cuisine food courts and cafeterias</p>
+                </div>
+                <div class="facility-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Wi-Fi Campus</h3>
+                    <p>High-speed internet connectivity across campus</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Apply Now</h2>
+            <p class="section-subtitle">Fill in your details and our admission team will contact you</p>
+            <form id="leadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (10-digit, India) *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+                <div class="form-group">
+                    <label for="state">State *</label>
+                    <select id="state" name="state" required>
+                        <option value="">Select State</option>
+                        <option value="Andhra Pradesh">Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="course">Course Interested *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option value="Computer Science Engineering">Computer Science Engineering</option>
+                        <option value="Medical Sciences">Medical Sciences</option>
+                        <option value="Business Administration">Business Administration</option>
+                        <option value="Law">Law</option>
+                        <option value="Biotechnology">Biotechnology</option>
+                        <option value="Architecture">Architecture</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="Electronics Engineering">Electronics Engineering</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="intakeYear">Intake Year *</label>
+                    <select id="intakeYear" name="intakeYear" required>
+                        <option value="">Select Intake Year</option>
+                        <option value="2024">2024</option>
+                        <option value="2025">2025</option>
+                        <option value="2026">2026</option>
+                    </select>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <span>I consent to receive communications from SRM University regarding admissions and programs *</span>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Submit Application</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SRM University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fees Modal -->
+    <div id="feesModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeFeesModal()">&times;</span>
+            <h2>Course-wise Fee Structure</h2>
+            <div id="feesContent" class="fees-content">
+                <p>Loading fees...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
